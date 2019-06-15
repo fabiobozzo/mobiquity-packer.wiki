@@ -7,7 +7,7 @@ At first glance, I smiled and told to myself: "great! that's the good old -knaps
 Knapsack usually comes in different versions, the most common ones include: unbounded, bounded, 0-1, continuous and so on. In our case, it looks like we're facing the 0-1. In other words, we can pick (or not pick) every item just one time. 
 
 The key point here is computational complexity. Anyone can manage to solve the problem by simply building ALL possible items combos, then loop over them, discarding impossible ones and sorting by value, to get the maximum one. 
-However, that is the less efficient solution at all: as the number of items is
+However, that is the less efficient solution at all: as the number of items grows a little, the computation time increase enormously. 
 
 Then I read again the assignment and noticed something tricky both in constraints and input sample. 
 First of all, **weights have decimals**! My house of cards suddenly collapsed. 
