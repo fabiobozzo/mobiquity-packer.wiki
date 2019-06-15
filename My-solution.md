@@ -17,7 +17,13 @@ The way to improve algorithm performance is **dynamic programming**.
 Re-computations of same subproblems can be avoided by constructing a temporary bi-dimensional array in a bottom up manner.
 Complexity is O(nW) where n is the number of items and W is the capacity of knapsack.
 
+My plan is to show you both implementations and compare their performance. Easy peasy.
+
 ***
 
 Then I read again the assignment and noticed something tricky both in constraints and input sample. 
 First of all, **weights have decimals**! My house of cards suddenly collapsed. 
+Having fractional weights transforms our problem into the "continuous" knapsack, which has to be solved using an heuristic approach. 
+I thought a lot about the domain (a 'package' filled by 'things' for my friend) and tried to be pragmatic. 
+Although constraints section does not clarify that point, I assumed that weights would have at most two fractional digits, for simplicity. Anyway, that multiplies dynamic programming algorithm complexity X100 (because I have to convert weights to integers -without losing precision-).
+In addition to that, constraints no.2 states "_There might be up to **15** items you need to choose from_".
