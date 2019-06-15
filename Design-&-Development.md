@@ -15,4 +15,6 @@ Packer.process perform three tasks:
 Point no.2 involves a simple strategy design pattern implementation. 
 I wrote a common interface for the "solver" classes, then implemented a couple of solvers, plugged into the `Packer` class (I would have used dependency injection in a real-world context). 
 
+I tried to follow the SRP (Single-responsibility principle), too. For example, I created the `ConfigurationParser` class in order to decouple input data parsing logic from the rest of the application.
+
 Finally, I added comments to the non-trivial code sections. 
