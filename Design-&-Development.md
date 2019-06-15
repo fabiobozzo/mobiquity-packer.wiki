@@ -1,4 +1,4 @@
-I first setup an empty Maven project. No dependencies, just JRE 1.8 and Unit.
+I first setup an empty Maven project. No dependencies, just JRE 1.8 and JUnit.
 
 I put the input and output samples content into two text files under src/test/resources.
 Then I started writing unit tests, following a TDD approach. 
